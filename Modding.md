@@ -42,3 +42,4 @@ This is an example save file for the game to use when creating a new save or whe
 
 ### Publishing
 Now that you have edited the data files, create a new GitHub repo and put the changed data files into that. Whenever you want to play, just replace the original data files with your new ones. Here is an example plugin for you to see: https://github.com/lumbar527/laser-guns-of-kathallion
+**[Important: If you edit the data files, remember that they are licensed under the copyleft GPL-3.0-or-later license.]**
