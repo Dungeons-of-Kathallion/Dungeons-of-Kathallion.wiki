@@ -1,5 +1,6 @@
-So, you want to learn the secrets of Dungeons-of-Kathallion data files? Then come on in...
+# So, you want to learn the secrets of Dungeons-of-Kathallion data files? Then come on in...
 
+## Items
 Open up the `items.yaml` file as an example. It contains a list of items that you could collect on your journey.
 Here's an example:
 ```
@@ -13,6 +14,7 @@ The first line, `Sword:` says the name of the item. The colon just says, "Here c
 
 **[Note: Healing Potion stuff is not tied to data files yet.]**
 
+## Map
 Now, let's let you pick up your "Laser Gun" on the map.
 Here's an example from `map.yaml`:
 ```
@@ -34,5 +36,9 @@ The `x` and `y` are fairly simple: they say where this point is. Positive `x` is
 
 Another important thing is at the top of the data file: `coordinate count: 7`. If you add any more points, add the number of points you added to the seven.
 
+## Starts
 One more data file: `start.txt`
 This is an example save file for the game to use when creating a new save or when you die. I'll let you figure it out, as explaining it would tell you how to cheat.
+
+### Publishing
+Now that you have edited the data files, create a new GitHub repo and put the changed data files into that. Whenever you want to play, just replace the original data files with your new ones. Here is an example plugin for you to see: https://github.com/lumbar527/laser-guns-of-kathallion
