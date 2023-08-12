@@ -15,4 +15,4 @@ Map locations will be able to have dialog in them, and have conditions for wheth
 - [ ] Get selecting weapons to work properly for fighting.
 
 ### Plugin-Support or Long-Term Goals
-- [ ] Mounts, for making travel go faster. (see #10)
+- [ ] Mounts, for making travel go faster. (see [#10](https://github.com/lumbar527/Dungeons-of-Kathallion/issues/10))
