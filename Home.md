@@ -3,3 +3,4 @@ Dungeons-of-Kathallion will be a text adventure game where you explore ancient d
 * [FAQ](FAQ)
 * [Running the game](Running_the_game)
 * [Creating mods/plugins](Modding)
+* [Goals](Goals)
