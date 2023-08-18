@@ -21,6 +21,7 @@ Here's an example from `map.yaml`:
 point6:
   x: 1
   y: -1
+  map zone: "Dungeon Entrance"
   item:
   - None
   enemy: 1
@@ -31,6 +32,7 @@ point6:
 ```
 `point6` is the name of the location. Any new map points must be named `point<number>` so they work with the searching function.
 The `x` and `y` are fairly simple: they say where this point is. Positive `x` is East, positive `y` is North. Don't make two points with the same coordinates.
+`map_zone` is simply an area name. It's only purpose is for an extra thing the player will see. Set it to a string.
 `item` is a list of the items at this point. If there are no items, write `None`. For adding your "Laser Gun", replace none with "Laser Gun" on any point.
 `blocked` says the directions you **cannot** go.
 
