@@ -8,10 +8,14 @@ To run Dungeons-of-Kathallion, all you need to do is have all the files as organ
 ```
 cd path/to/Dungeons-of-Kathallion
 ```
-4. Then, run this code:
+4. Make sure you have the required modules; they can be found in `requirements.txt`. To download them, run this command:
+```
+pip install -r requirements.txt
+```
+5. Then, run this code:
 ```
 python main.py
 ```
 If that doesn't work, you probably need to install the required libraries.
 
-5. Play!
+6. Play!
