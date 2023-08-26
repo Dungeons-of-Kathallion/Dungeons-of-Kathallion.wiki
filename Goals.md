@@ -1,6 +1,7 @@
 ### Goals for 1.0:
 - [x] Complete map and item list.
-- [x] Plot
+- [x] Plot functionality
+- [ ] Plot
 
 ### Smaller Goals
 - [ ] Get selecting weapons to work properly for fighting.
