@@ -12,8 +12,6 @@ Sword:
 ```
 The first line, `Sword:` says the name of the item. The colon just says, "Here comes the data!" The next line says the type of item, which says what it is used for. The Sword is a "Weapon" which means it can be used in combat. The `damage` is the maximum damage value of the Weapon, and the `defend` is the maximum amount of damage that can be blocked. `description` is what it sounds like: stuff about this item. Just look around in the data file and try making your own weapon: a "Laser Gun".
 
-**[Note: Healing Potion stuff is not tied to data files yet.]**
-
 ## Map
 Now, let's let you pick up your "Laser Gun" on the map.
 Here's an example from `map.yaml`:
