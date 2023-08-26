@@ -1,5 +1,5 @@
 ### Goals for 1.0:
-- [ ] Complete map and item list.
+- [x] Complete map and item list.
 - [x] Plot
 
 ### Smaller Goals
