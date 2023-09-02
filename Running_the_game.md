@@ -16,6 +16,5 @@ pip install -r requirements.txt
 ```
 python main.py
 ```
-If that doesn't work, you probably need to install the required libraries.
 
 6. Play!
