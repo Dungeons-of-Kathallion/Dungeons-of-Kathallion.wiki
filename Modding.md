@@ -2,15 +2,21 @@
 
 ## Items
 Open up the `items.yaml` file as an example. It contains a list of items that you could collect on your journey.
-Here's an example:
+
+All items contain a name, a description, and a type. The name is what you're calling the dictionary that stores the items; it will also be used in-game as the item name. The description is a string describing the weapon. The type is what the item is used as.
+
+### Weapons
 ```
 Sword:
   type: "Weapon"
   damage: 5
   defend: 6
+  agility: .1
   description: "Your generic sword."
 ```
-The first line, `Sword:` says the name of the item. The colon just says, "Here comes the data!" The next line says the type of item, which says what it is used for. The Sword is a "Weapon" which means it can be used in combat. The `damage` is the maximum damage value of the Weapon, and the `defend` is the maximum amount of damage that can be blocked. `description` is what it sounds like: stuff about this item. Just look around in the data file and try making your own weapon: a "Laser Gun".
+The **Sword** is the basic weapon you start out with. The first value it has is `damage`. Damage says how much health a target will lose when you hit it with the weapon. Simple enough.
+`defend` is how much damage you block when you take the **[D]efend** action in combat.
+`agility` is related to your chance of dodging the enemy's attack. The more agility you have, the more likely it is that you will dodge the attack.
 
 ## Map
 Now, let's let you pick up your "Laser Gun" on the map.
